@@ -1,0 +1,5 @@
+[{"universe":[{"name":"AAA","szDecimals":2,"maxLeverage":10},{"name":"BBB","szDecimals":2,"maxLeverage":10},{"name":"SMALL","szDecimals":2,"maxLeverage":10},{"name":"DEAD","szDecimals":2,"maxLeverage":10,"isDelisted":true}]},
+[{"funding":"0.0001","openInterest":"100000","markPx":"50","dayNtlVlm":"9000000"},
+ {"funding":"0.0000125","openInterest":"1000000","markPx":"10","dayNtlVlm":"5000000"},
+ {"funding":"0.001","openInterest":"10","markPx":"1","dayNtlVlm":"100"},
+ {"funding":"0.001","openInterest":"999999","markPx":"100","dayNtlVlm":"100"}]]
