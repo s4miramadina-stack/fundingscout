@@ -1,0 +1,3 @@
+# Spec v0 (prompt given to the AI assistant, 27 Nov 2026)
+
+Build a paper-only funding-rate spread scanner in Python stdlib. Data: Hyperliquid public info API only (metaAndAssetCtxs, predictedFundings). Normalise to hourly using fundingIntervalHours (default HL 1h, CEX 8h). Filter OI >= $2M. Best pair = long lowest rate, short highest. Cost = taker fee x 4 fills. Report spread APR, break-even hours, net APR over 72h hold. Paper ledger: enter when net APR >= 20% and break-even <= 24h, max 3 positions, $1000 notional; exit after 2 consecutive ticks with spread APR < 5% (rollover guard). No keys, no orders.
